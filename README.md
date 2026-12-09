@@ -26,7 +26,7 @@ Expected: **7 tests pass, 0 fail.**
 | A failed run | Recorded as failed; no alerts; it is charged its reserved budget. A broken source is not recorded as "no matches". |
 | A partial run | Recorded as partial. Only evidence that fully passes its checks can alert. |
 | Same day checked twice | Refused (`already_checked`). A missed day is not backfilled. |
-| Spending | Each check reserves up to a per-check limit, within a total limit. If actual cost overruns the reservation, the watch stops with outcome `overrun` and sends nothing. When the total is used up: `budget_exhausted`. |
+| Spending | Each check reserves up to a per-check limit, within a total limit. A failed check is charged its observed cost when known, otherwise its reservation. If actual cost overruns the reservation, the watch stops with outcome `overrun` and sends nothing. When the total is used up: `budget_exhausted`. |
 
 [`src/watch.mjs`](src/watch.mjs) is the core. [`src/decision-disposition.mjs`](src/decision-disposition.mjs) turns requirement checks into "recommended", "needs confirmation" or "excluded". [`src/watch-preview.mjs`](src/watch-preview.mjs) runs a five-day fictional lifecycle for four example searches (an item, a rental, a used car, a job) with invented prices, and [`tests/watch.test.mjs`](tests/watch.test.mjs) checks everything above.
 
