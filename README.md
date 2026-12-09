@@ -24,7 +24,7 @@ Expected: **7 tests pass, 0 fail.**
 | Old evidence, future-dated evidence, a source not approved for alerts, or a requirement still "unknown" | Never opens an alert. |
 | Two observations that disagree at the same moment | Suppressed until they agree (`needs_confirmation`). |
 | A failed run | Recorded as failed; no alerts; it is charged its reserved budget. A broken source is not recorded as "no matches". |
-| A partial run | Recorded as partial, with no alerts from incomplete evidence. |
+| A partial run | Recorded as partial. Only evidence that fully passes its checks can alert. |
 | Same day checked twice | Refused (`already_checked`). A missed day is not backfilled. |
 | Spending | Each check reserves up to a per-check limit, within a total limit. If actual cost overruns the reservation, the watch stops with outcome `overrun` and sends nothing. When the total is used up: `budget_exhausted`. |
 
