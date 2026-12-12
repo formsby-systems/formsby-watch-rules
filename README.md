@@ -2,7 +2,7 @@
 
 **Alert rules and spending limits for saved searches.**
 
-I built Formsby with AI coding assistance to help people find homes, cars, jobs or items. I designed watch rules for saved searches to identify new matches and price drops. I designed the watch rules to suppress repeats and stale listings, distinguish a failed check from an empty result, and cap what each watch can spend. This repository contains the decision logic. [Formsby case study](https://formsby-systems.github.io/engineering-portfolio/formsby.html)
+I built Formsby with AI coding assistance to help people find homes, cars or items. I designed watch rules for saved searches to identify new matches and price drops. I designed the watch rules to suppress repeats and stale listings, distinguish a failed check from an empty result, and cap what each watch can spend. This repository contains the decision logic. [Formsby case study](https://formsby-systems.github.io/engineering-portfolio/formsby.html)
 
 ## Run it (no dependencies, a few seconds)
 
